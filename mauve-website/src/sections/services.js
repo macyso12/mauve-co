@@ -5,7 +5,7 @@ export const ALL_FEATURES = [
   { id: 'consultation',     label: 'Initial consultation (1–2 sessions)' },
   { id: 'assistant',        label: 'Assistant coordinator' },
   { id: 'vendor-comm',      label: 'Vendor communication' },
-  { id: 'timeline-mgmt',    label: 'Timeline creation & management' },
+  { id: 'timeline-mgmt',    label: 'Timeline management & oversight' },
   { id: 'venue-walkthrough',label: 'Venue walkthrough' },
   { id: 'full-day',         label: 'Full day-of coordination' },
   { id: 'locations',        label: 'Supports up to 2 locations' },
