@@ -16,6 +16,8 @@ export const ALL_FEATURES = [
   { id: 'vendor-sourcing',  label: 'Vendor sourcing & contract review' },
   { id: 'budget',           label: 'Budget tracking & RSVP management' },
   { id: 'engagement',       label: 'Engagement & shower coordination' },
+  { id: 'vendor-booking',   label: 'Full vendor booking and management' },
+  { id: 'design-decor',     label: 'Design and decor direction' },
 ];
 
 export const PACKAGES = [
@@ -39,7 +41,7 @@ export const PACKAGES = [
     name: 'Day-Of Coordinator',
     price: 'From $800',
     unit: '',
-    note: 'Most Popular',
+    note: '2 coordinators · Up to 8 hrs',
     popular: true,
     inheritsFrom: 'Hourly Helper',
     bestFor: [
@@ -77,7 +79,7 @@ export const PACKAGES = [
       'You want someone to handle vendors, budget, and logistics',
       'You want the most stress-free planning experience possible',
     ],
-    ownFeatures: ['venue-scouting', 'vendor-sourcing', 'budget', 'engagement'],
+    ownFeatures: ['venue-scouting', 'vendor-sourcing', 'budget', 'engagement', 'vendor-booking', 'design-decor'],
   },
 ];
 
