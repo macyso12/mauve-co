@@ -22,39 +22,24 @@ export const ALL_FEATURES = [
 
 export const PACKAGES = [
   {
-    id: 'hourly-helper',
-    name: 'Hourly Helper',
-    price: '$80',
-    unit: '/hr',
-    note: 'Up to 4-hours onsite support',
-    popular: false,
-    inheritsFrom: null,
-    bestFor: [
-      'You need day-of support on a budget',
-      'You just need extra hands for a few hours',
-      "You're a creative DIYer. Let us help to do it together 🤍",
-    ],
-    ownFeatures: ['setup', 'vendor-receiving', 'guest-assist', 'consultation'],
-  },
-  {
     id: 'day-of-coordinator',
     name: 'Day-Of Coordinator',
-    price: 'From $800',
+    price: 'From $1,000',
     unit: '',
     note: '2 coordinators · Up to 8 hrs',
     popular: true,
-    inheritsFrom: 'Hourly Helper',
+    inheritsFrom: null,
     bestFor: [
       "You've planned everything yourself but want to be fully present on your wedding",
       'You want full coverage without paying for months of planning',
       'You need to satisfy venue requirements of an onsite Day-Of Coordinator (DOC)',
     ],
-    ownFeatures: ['assistant', 'vendor-comm', 'timeline-mgmt', 'venue-walkthrough', 'full-day', 'locations'],
+    ownFeatures: ['setup', 'vendor-receiving', 'guest-assist', 'consultation', 'assistant', 'vendor-comm', 'timeline-mgmt', 'venue-walkthrough', 'full-day', 'locations'],
   },
   {
     id: 'partial-planning',
     name: 'Partial Planning',
-    price: 'From $1,500',
+    price: 'From $1,600',
     unit: '',
     note: 'Partial planning',
     popular: false,

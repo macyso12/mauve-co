@@ -1,5 +1,5 @@
 export const ADDONS = [
-  { id: 'vendor-research',   name: 'Vendor Discovery & Shortlist',  price: '$60', description: '3–5 vetted vendor options per category, curated for you.' },
+  { id: 'keepsakes',         name: 'Key Chain Keep Sakes / Wedding Favors', price: '$500', description: 'Custom keepsake key chains and personalized wedding favors for your guests.' },
   { id: 'wedding-website',   name: 'Wedding Website Setup',         price: '$100', description: 'Zola or The Knot setup with details, RSVP & registry.' },
   { id: 'stationery-design', name: 'Stationery Design',             price: '$125', description: 'Custom invitations, save-the-dates, menus & programs.' },
 { id: 'trilingual',        name: 'Trilingual Support',            price: 'Free', description: 'Coordination available in English, Cantonese, and Mandarin.' },
